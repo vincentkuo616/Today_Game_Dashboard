@@ -1,5 +1,13 @@
 [
   {
+    "OverviewPage": "Breeze of Glory 2026",
+    "TeamA": "GONGJI",
+    "TeamB": "HMBLE",
+    "ScoreA": 1,
+    "ScoreB": 3,
+    "LatestGameTime": "2026-11-29 12:47:00"
+  },
+  {
     "OverviewPage": "Streamers Clash/Season 5",
     "TeamA": "Johnyho Okresní Přebor",
     "TeamB": "SGooByDooByDoo",
@@ -291,7 +299,7 @@
     "OverviewPage": "Prime League 2nd Division/2027 Season/Fall Split",
     "TeamA": "DKB XPERION NXT",
     "TeamB": "VfB eSports",
-    "ScoreA": 2,
+    "ScoreA": 1,
     "ScoreB": 1,
     "LatestGameTime": "2026-11-13 20:24:00"
   },
@@ -307,8 +315,8 @@
     "OverviewPage": "Komplettligaen/2026 Season/Autumn Playoffs",
     "TeamA": "Rich Gang (Norwegian Team)",
     "TeamB": "VES Japan",
-    "ScoreA": 1,
-    "ScoreB": 3,
+    "ScoreA": 0,
+    "ScoreB": 1,
     "LatestGameTime": "2026-11-13 19:12:00"
   }
 ]
