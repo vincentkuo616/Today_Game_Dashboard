@@ -1,6 +1,86 @@
 [
   {
     "OverviewPage": "ElmiilloR Invitational Cup 2026",
+    "TeamA": "Desqualificats",
+    "TeamB": "Sakura (Spanish Team)",
+    "ScoreA": 1,
+    "ScoreB": 0,
+    "LatestGameTime": "2026-12-02 21:31:00"
+  },
+  {
+    "OverviewPage": "ElmiilloR Invitational Cup 2026",
+    "TeamA": "Coi",
+    "TeamB": "Los Chavalines",
+    "ScoreA": 0,
+    "ScoreB": 2,
+    "LatestGameTime": "2026-12-02 20:30:00"
+  },
+  {
+    "OverviewPage": "Streamers Clash/Season 5",
+    "TeamA": "Kolofouovo Bezcitný Gorily",
+    "TeamB": "Tomomočky",
+    "ScoreA": 0,
+    "ScoreB": 1,
+    "LatestGameTime": "2026-12-02 20:25:00"
+  },
+  {
+    "OverviewPage": "ElmiilloR Invitational Cup 2026",
+    "TeamA": "Pilates & Matcha",
+    "TeamB": "Sakura (Spanish Team)",
+    "ScoreA": 1,
+    "ScoreB": 1,
+    "LatestGameTime": "2026-12-02 20:24:00"
+  },
+  {
+    "OverviewPage": "Streamers Clash/Season 5",
+    "TeamA": "Natyly Masové Kuličky",
+    "TeamB": "Vrum Véva Vrum",
+    "ScoreA": 1,
+    "ScoreB": 0,
+    "LatestGameTime": "2026-12-02 19:43:00"
+  },
+  {
+    "OverviewPage": "Streamers Clash/Season 5",
+    "TeamA": "Freezovi OneBlaďáci",
+    "TeamB": "Kamilius a Kukisman Incorporated",
+    "ScoreA": 0,
+    "ScoreB": 1,
+    "LatestGameTime": "2026-12-02 18:56:00"
+  },
+  {
+    "OverviewPage": "Streamers Clash/Season 5",
+    "TeamA": "Dvorsnův institut kritiky",
+    "TeamB": "Karzzyho Opičí Imaginárium",
+    "ScoreA": 1,
+    "ScoreB": 0,
+    "LatestGameTime": "2026-12-02 17:50:00"
+  },
+  {
+    "OverviewPage": "Streamers Clash/Season 5",
+    "TeamA": "Johnyho Okresní Přebor",
+    "TeamB": "Kamilius a Kukisman Incorporated",
+    "ScoreA": 0,
+    "ScoreB": 1,
+    "LatestGameTime": "2026-12-02 16:55:00"
+  },
+  {
+    "OverviewPage": "ElmiilloR Invitational Cup 2026",
+    "TeamA": "Coi",
+    "TeamB": "Los Xokeros",
+    "ScoreA": 1,
+    "ScoreB": 1,
+    "LatestGameTime": "2026-12-02 16:39:00"
+  },
+  {
+    "OverviewPage": "Streamers Clash/Season 5",
+    "TeamA": "Lynx Dark Tulenyx",
+    "TeamB": "Twightova Druhá Dynastie",
+    "ScoreA": 1,
+    "ScoreB": 0,
+    "LatestGameTime": "2026-12-02 16:04:00"
+  },
+  {
+    "OverviewPage": "ElmiilloR Invitational Cup 2026",
     "TeamA": "Los Chavalines",
     "TeamB": "Quesazos",
     "ScoreA": 1,
@@ -251,7 +331,7 @@
     "OverviewPage": "GG Arena by Teknosa Season 2",
     "TeamA": "PCIFIC Esports",
     "TeamB": "Çakıl",
-    "ScoreA": 4,
+    "ScoreA": 2,
     "ScoreB": 3,
     "LatestGameTime": "2026-11-28 15:44:00"
   },
@@ -318,69 +398,5 @@
     "ScoreA": 3,
     "ScoreB": 2,
     "LatestGameTime": "2026-11-24 20:39:00"
-  },
-  {
-    "OverviewPage": "Prime League 2nd Division/2027 Season/Fall Relegation",
-    "TeamA": "404 Multigaming e.V.",
-    "TeamB": "Team 300",
-    "ScoreA": 1,
-    "ScoreB": 3,
-    "LatestGameTime": "2026-11-24 19:38:00"
-  },
-  {
-    "OverviewPage": "Nova Series/2026 Season/Playoffs",
-    "TeamA": "SK Gaming Avarosa",
-    "TeamB": "The Six Tung Tung Tung Sahurs",
-    "ScoreA": 2,
-    "ScoreB": 1,
-    "LatestGameTime": "2026-11-21 19:56:00"
-  },
-  {
-    "OverviewPage": "Breeze of Glory 2026",
-    "TeamA": "GONGJI",
-    "TeamB": "Zena Esports",
-    "ScoreA": 3,
-    "ScoreB": 0,
-    "LatestGameTime": "2026-11-21 19:00:00"
-  },
-  {
-    "OverviewPage": "Nova Series/2026 Season/Playoffs",
-    "TeamA": "Mental Rush",
-    "TeamB": "Vitality Rising Bees",
-    "ScoreA": 0,
-    "ScoreB": 2,
-    "LatestGameTime": "2026-11-21 17:00:00"
-  },
-  {
-    "OverviewPage": "Madrid in Game 2026",
-    "TeamA": "Oxygen Gaming",
-    "TeamB": "UCAM University Esports",
-    "ScoreA": 1,
-    "ScoreB": 2,
-    "LatestGameTime": "2026-11-21 13:23:00"
-  },
-  {
-    "OverviewPage": "Breeze of Glory 2026",
-    "TeamA": "GONGJI",
-    "TeamB": "Macko Esports",
-    "ScoreA": 3,
-    "ScoreB": 2,
-    "LatestGameTime": "2026-11-20 20:34:00"
-  },
-  {
-    "OverviewPage": "GG Arena by Teknosa Season 2",
-    "TeamA": "SU Esports",
-    "TeamB": "Çakıl",
-    "ScoreA": 1,
-    "ScoreB": 3,
-    "LatestGameTime": "2026-11-19 18:07:00"
-  },
-  {
-    "OverviewPage": "GG Arena by Teknosa Season 2",
-    "TeamA": "Balta Esports",
-    "TeamB": "SU Esports",
-    "ScoreA": 0,
-    "ScoreB": 2,
-    "LatestGameTime": "2026-11-17 17:55:00"
   }
 ]
