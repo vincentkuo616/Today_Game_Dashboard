@@ -1,5 +1,13 @@
 [
   {
+    "OverviewPage": "Prime League 2nd Division/2027 Season/Fall Playoffs",
+    "TeamA": "Hannover Esports e.V.",
+    "TeamB": "The Bandits Prime",
+    "ScoreA": 0,
+    "ScoreB": 3,
+    "LatestGameTime": "2026-12-04 18:59:00"
+  },
+  {
     "OverviewPage": "ElmiilloR Invitational Cup 2026",
     "TeamA": "Los Chavalines",
     "TeamB": "Los Xokeros",
@@ -390,13 +398,5 @@
     "ScoreA": 3,
     "ScoreB": 0,
     "LatestGameTime": "2026-11-27 18:37:00"
-  },
-  {
-    "OverviewPage": "Streamers Clash/Season 5",
-    "TeamA": "Natyly Masové Kuličky",
-    "TeamB": "Twightova Druhá Dynastie",
-    "ScoreA": 1,
-    "ScoreB": 0,
-    "LatestGameTime": "2026-11-27 17:47:00"
   }
 ]
