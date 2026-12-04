@@ -1,6 +1,30 @@
 [
   {
     "OverviewPage": "ElmiilloR Invitational Cup 2026",
+    "TeamA": "Los Chavalines",
+    "TeamB": "Los Xokeros",
+    "ScoreA": 0,
+    "ScoreB": 2,
+    "LatestGameTime": "2026-12-03 22:41:00"
+  },
+  {
+    "OverviewPage": "ElmiilloR Invitational Cup 2026",
+    "TeamA": "Coi",
+    "TeamB": "Quesazos",
+    "ScoreA": 0,
+    "ScoreB": 2,
+    "LatestGameTime": "2026-12-03 20:31:00"
+  },
+  {
+    "OverviewPage": "ElmiilloR Invitational Cup 2026",
+    "TeamA": "Desqualificats",
+    "TeamB": "El Reinado Del Terror",
+    "ScoreA": 0,
+    "ScoreB": 2,
+    "LatestGameTime": "2026-12-03 18:31:00"
+  },
+  {
+    "OverviewPage": "ElmiilloR Invitational Cup 2026",
     "TeamA": "Desqualificats",
     "TeamB": "Sakura (Spanish Team)",
     "ScoreA": 1,
@@ -374,29 +398,5 @@
     "ScoreA": 1,
     "ScoreB": 0,
     "LatestGameTime": "2026-11-27 17:47:00"
-  },
-  {
-    "OverviewPage": "Streamers Clash/Season 5",
-    "TeamA": "Dvorsnův institut kritiky",
-    "TeamB": "SGooByDooByDoo",
-    "ScoreA": 1,
-    "ScoreB": 0,
-    "LatestGameTime": "2026-11-27 16:57:00"
-  },
-  {
-    "OverviewPage": "Streamers Clash/Season 5",
-    "TeamA": "Tomomočky",
-    "TeamB": "Vrum Véva Vrum",
-    "ScoreA": 1,
-    "ScoreB": 0,
-    "LatestGameTime": "2026-11-27 16:09:00"
-  },
-  {
-    "OverviewPage": "Prime League 2nd Division/2027 Season/Fall Relegation",
-    "TeamA": "MT1 Esports",
-    "TeamB": "Reveal Multigaming",
-    "ScoreA": 3,
-    "ScoreB": 2,
-    "LatestGameTime": "2026-11-24 20:39:00"
   }
 ]
