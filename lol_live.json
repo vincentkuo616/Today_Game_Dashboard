@@ -1,11 +1,51 @@
 [
   {
+    "OverviewPage": "League of Legends Caster & Host Championship 2026",
+    "TeamA": "OIG (LCC Team)",
+    "TeamB": "WR Boys",
+    "ScoreA": 2,
+    "ScoreB": 0,
+    "LatestGameTime": "2026-12-05 10:10:00"
+  },
+  {
+    "OverviewPage": "League of Legends Caster & Host Championship 2026",
+    "TeamA": "Gaozi Black Sword",
+    "TeamB": "WE Gold",
+    "ScoreA": 2,
+    "ScoreB": 0,
+    "LatestGameTime": "2026-12-05 08:09:00"
+  },
+  {
+    "OverviewPage": "ElmiilloR Invitational Cup 2026",
+    "TeamA": "Los Xokeros",
+    "TeamB": "Quesazos",
+    "ScoreA": 2,
+    "ScoreB": 0,
+    "LatestGameTime": "2026-12-04 22:11:00"
+  },
+  {
+    "OverviewPage": "ElmiilloR Invitational Cup 2026",
+    "TeamA": "El Reinado Del Terror",
+    "TeamB": "Los Chavalines",
+    "ScoreA": 2,
+    "ScoreB": 0,
+    "LatestGameTime": "2026-12-04 20:31:00"
+  },
+  {
     "OverviewPage": "Prime League 2nd Division/2027 Season/Fall Playoffs",
     "TeamA": "Hannover Esports e.V.",
     "TeamB": "The Bandits Prime",
     "ScoreA": 0,
     "ScoreB": 3,
     "LatestGameTime": "2026-12-04 18:59:00"
+  },
+  {
+    "OverviewPage": "ElmiilloR Invitational Cup 2026",
+    "TeamA": "Coi",
+    "TeamB": "Sakura (Spanish Team)",
+    "ScoreA": 1,
+    "ScoreB": 1,
+    "LatestGameTime": "2026-12-04 18:34:00"
   },
   {
     "OverviewPage": "ElmiilloR Invitational Cup 2026",
@@ -20,8 +60,8 @@
     "TeamA": "Coi",
     "TeamB": "Quesazos",
     "ScoreA": 0,
-    "ScoreB": 2,
-    "LatestGameTime": "2026-12-03 20:31:00"
+    "ScoreB": 1,
+    "LatestGameTime": "2026-12-03 19:22:00"
   },
   {
     "OverviewPage": "ElmiilloR Invitational Cup 2026",
@@ -358,45 +398,5 @@
     "ScoreA": 1,
     "ScoreB": 0,
     "LatestGameTime": "2026-11-28 16:12:00"
-  },
-  {
-    "OverviewPage": "GG Arena by Teknosa Season 2",
-    "TeamA": "PCIFIC Esports",
-    "TeamB": "Çakıl",
-    "ScoreA": 2,
-    "ScoreB": 3,
-    "LatestGameTime": "2026-11-28 15:44:00"
-  },
-  {
-    "OverviewPage": "Streamers Clash/Season 5",
-    "TeamA": "Freezovi OneBlaďáci",
-    "TeamB": "Johnyho Okresní Přebor",
-    "ScoreA": 1,
-    "ScoreB": 0,
-    "LatestGameTime": "2026-11-27 20:36:00"
-  },
-  {
-    "OverviewPage": "Streamers Clash/Season 5",
-    "TeamA": "Kolofouovo Bezcitný Gorily",
-    "TeamB": "Lynx Dark Tulenyx",
-    "ScoreA": 0,
-    "ScoreB": 1,
-    "LatestGameTime": "2026-11-27 19:40:00"
-  },
-  {
-    "OverviewPage": "Streamers Clash/Season 5",
-    "TeamA": "Kamilius a Kukisman Incorporated",
-    "TeamB": "Karzzyho Opičí Imaginárium",
-    "ScoreA": 0,
-    "ScoreB": 1,
-    "LatestGameTime": "2026-11-27 18:41:00"
-  },
-  {
-    "OverviewPage": "Prime League 2nd Division/2027 Season/Fall Playoffs",
-    "TeamA": "DKB XPERION NXT",
-    "TeamB": "Hannover Esports e.V.",
-    "ScoreA": 3,
-    "ScoreB": 0,
-    "LatestGameTime": "2026-11-27 18:37:00"
   }
 ]
