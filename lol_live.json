@@ -1,5 +1,13 @@
 [
   {
+    "OverviewPage": "Prime League 2nd Division/2027 Season/Fall Playoffs",
+    "TeamA": "Babos Gaming",
+    "TeamB": "regnum4games",
+    "ScoreA": 3,
+    "ScoreB": 1,
+    "LatestGameTime": "2026-12-05 19:18:00"
+  },
+  {
     "OverviewPage": "League of Legends Caster & Host Championship 2026",
     "TeamA": "OIG (LCC Team)",
     "TeamB": "WR Boys",
@@ -390,13 +398,5 @@
     "ScoreA": 1,
     "ScoreB": 0,
     "LatestGameTime": "2026-11-28 17:09:00"
-  },
-  {
-    "OverviewPage": "Streamers Clash/Season 5",
-    "TeamA": "Kolofouovo Bezcitný Gorily",
-    "TeamB": "Natyly Masové Kuličky",
-    "ScoreA": 1,
-    "ScoreB": 0,
-    "LatestGameTime": "2026-11-28 16:12:00"
   }
 ]
