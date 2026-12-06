@@ -1,5 +1,21 @@
 [
   {
+    "OverviewPage": "League of Legends Caster & Host Championship 2026",
+    "TeamA": "Gaozi Black Sword",
+    "TeamB": "OIG (LCC Team)",
+    "ScoreA": 2,
+    "ScoreB": 0,
+    "LatestGameTime": "2026-12-06 10:01:00"
+  },
+  {
+    "OverviewPage": "League of Legends Caster & Host Championship 2026",
+    "TeamA": "WE Gold",
+    "TeamB": "WR Boys",
+    "ScoreA": 0,
+    "ScoreB": 2,
+    "LatestGameTime": "2026-12-06 08:10:00"
+  },
+  {
     "OverviewPage": "Prime League 2nd Division/2027 Season/Fall Playoffs",
     "TeamA": "Babos Gaming",
     "TeamB": "regnum4games",
@@ -382,21 +398,5 @@
     "ScoreA": 1,
     "ScoreB": 0,
     "LatestGameTime": "2026-11-28 18:55:00"
-  },
-  {
-    "OverviewPage": "Prime League 2nd Division/2027 Season/Fall Playoffs",
-    "TeamA": "Babos Gaming",
-    "TeamB": "VfB eSports",
-    "ScoreA": 1,
-    "ScoreB": 3,
-    "LatestGameTime": "2026-11-28 18:51:00"
-  },
-  {
-    "OverviewPage": "Streamers Clash/Season 5",
-    "TeamA": "Dvorsnův institut kritiky",
-    "TeamB": "Freezovi OneBlaďáci",
-    "ScoreA": 0,
-    "ScoreB": 1,
-    "LatestGameTime": "2026-11-28 18:08:00"
   }
 ]
