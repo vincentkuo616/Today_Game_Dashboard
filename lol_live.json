@@ -1,5 +1,29 @@
 [
   {
+    "OverviewPage": "League of Legends Caster & Host Championship 2026",
+    "TeamA": "Gaozi Black Sword",
+    "TeamB": "PIG (LCC Team)",
+    "ScoreA": 2,
+    "ScoreB": 1,
+    "LatestGameTime": "2026-12-09 12:25:00"
+  },
+  {
+    "OverviewPage": "League of Legends Caster & Host Championship 2026",
+    "TeamA": "OIG (LCC Team)",
+    "TeamB": "WE Gold",
+    "ScoreA": 0,
+    "ScoreB": 2,
+    "LatestGameTime": "2026-12-09 10:01:00"
+  },
+  {
+    "OverviewPage": "ElmiilloR Invitational Cup 2026",
+    "TeamA": "Desqualificats",
+    "TeamB": "Los Chavalines",
+    "ScoreA": 2,
+    "ScoreB": 0,
+    "LatestGameTime": "2026-12-08 23:27:00"
+  },
+  {
     "OverviewPage": "Prime League 2nd Division/2027 Season/Fall Playoffs",
     "TeamA": "Babos Gaming",
     "TeamB": "The Bandits Prime",
@@ -16,12 +40,28 @@
     "LatestGameTime": "2026-12-08 20:17:00"
   },
   {
+    "OverviewPage": "ElmiilloR Invitational Cup 2026",
+    "TeamA": "Los Xokeros",
+    "TeamB": "Sakura (Spanish Team)",
+    "ScoreA": 1,
+    "ScoreB": 1,
+    "LatestGameTime": "2026-12-08 20:01:00"
+  },
+  {
     "OverviewPage": "Streamers Clash/Season 5",
     "TeamA": "Freezovi OneBlaďáci",
     "TeamB": "Kamilius a Kukisman Incorporated",
     "ScoreA": 0,
-    "ScoreB": 3,
+    "ScoreB": 2,
     "LatestGameTime": "2026-12-08 18:24:00"
+  },
+  {
+    "OverviewPage": "ElmiilloR Invitational Cup 2026",
+    "TeamA": "Coi",
+    "TeamB": "El Reinado Del Terror",
+    "ScoreA": 2,
+    "ScoreB": 0,
+    "LatestGameTime": "2026-12-08 16:01:00"
   },
   {
     "OverviewPage": "League of Legends Caster & Host Championship 2026",
@@ -292,7 +332,7 @@
     "TeamA": "Coi",
     "TeamB": "Los Chavalines",
     "ScoreA": 0,
-    "ScoreB": 2,
+    "ScoreB": 1,
     "LatestGameTime": "2026-12-02 20:30:00"
   },
   {
@@ -307,64 +347,8 @@
     "OverviewPage": "ElmiilloR Invitational Cup 2026",
     "TeamA": "Pilates & Matcha",
     "TeamB": "Sakura (Spanish Team)",
-    "ScoreA": 1,
-    "ScoreB": 1,
-    "LatestGameTime": "2026-12-02 20:24:00"
-  },
-  {
-    "OverviewPage": "Streamers Clash/Season 5",
-    "TeamA": "Natyly Masové Kuličky",
-    "TeamB": "Vrum Véva Vrum",
-    "ScoreA": 1,
-    "ScoreB": 0,
-    "LatestGameTime": "2026-12-02 19:43:00"
-  },
-  {
-    "OverviewPage": "Streamers Clash/Season 5",
-    "TeamA": "Dvorsnův institut kritiky",
-    "TeamB": "Karzzyho Opičí Imaginárium",
-    "ScoreA": 1,
-    "ScoreB": 0,
-    "LatestGameTime": "2026-12-02 17:50:00"
-  },
-  {
-    "OverviewPage": "Streamers Clash/Season 5",
-    "TeamA": "Johnyho Okresní Přebor",
-    "TeamB": "Kamilius a Kukisman Incorporated",
     "ScoreA": 0,
     "ScoreB": 1,
-    "LatestGameTime": "2026-12-02 16:55:00"
-  },
-  {
-    "OverviewPage": "ElmiilloR Invitational Cup 2026",
-    "TeamA": "Coi",
-    "TeamB": "Los Xokeros",
-    "ScoreA": 1,
-    "ScoreB": 1,
-    "LatestGameTime": "2026-12-02 16:39:00"
-  },
-  {
-    "OverviewPage": "Streamers Clash/Season 5",
-    "TeamA": "Lynx Dark Tulenyx",
-    "TeamB": "Twightova Druhá Dynastie",
-    "ScoreA": 1,
-    "ScoreB": 0,
-    "LatestGameTime": "2026-12-02 16:04:00"
-  },
-  {
-    "OverviewPage": "ElmiilloR Invitational Cup 2026",
-    "TeamA": "Los Chavalines",
-    "TeamB": "Quesazos",
-    "ScoreA": 1,
-    "ScoreB": 0,
-    "LatestGameTime": "2026-12-01 20:11:00"
-  },
-  {
-    "OverviewPage": "Streamers Clash/Season 5",
-    "TeamA": "Tomomočky",
-    "TeamB": "Twightova Druhá Dynastie",
-    "ScoreA": 1,
-    "ScoreB": 0,
-    "LatestGameTime": "2026-12-01 20:07:00"
+    "LatestGameTime": "2026-12-02 20:24:00"
   }
 ]
