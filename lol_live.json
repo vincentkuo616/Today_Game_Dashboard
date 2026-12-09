@@ -1,5 +1,29 @@
 [
   {
+    "OverviewPage": "Prime League 2nd Division/2027 Season/Fall Playoffs",
+    "TeamA": "Babos Gaming",
+    "TeamB": "The Bandits Prime",
+    "ScoreA": 2,
+    "ScoreB": 3,
+    "LatestGameTime": "2026-12-08 20:40:00"
+  },
+  {
+    "OverviewPage": "Streamers Clash/Season 5",
+    "TeamA": "Kamilius a Kukisman Incorporated",
+    "TeamB": "Natyly Masové Kuličky",
+    "ScoreA": 0,
+    "ScoreB": 2,
+    "LatestGameTime": "2026-12-08 20:17:00"
+  },
+  {
+    "OverviewPage": "Streamers Clash/Season 5",
+    "TeamA": "Freezovi OneBlaďáci",
+    "TeamB": "Kamilius a Kukisman Incorporated",
+    "ScoreA": 0,
+    "ScoreB": 3,
+    "LatestGameTime": "2026-12-08 18:24:00"
+  },
+  {
     "OverviewPage": "League of Legends Caster & Host Championship 2026",
     "TeamA": "PIG (LCC Team)",
     "TeamB": "WE Gold",
@@ -52,7 +76,7 @@
     "TeamA": "Lynx Dark Tulenyx",
     "TeamB": "Natyly Masové Kuličky",
     "ScoreA": 2,
-    "ScoreB": 2,
+    "ScoreB": 1,
     "LatestGameTime": "2026-12-07 18:17:00"
   },
   {
@@ -297,14 +321,6 @@
   },
   {
     "OverviewPage": "Streamers Clash/Season 5",
-    "TeamA": "Freezovi OneBlaďáci",
-    "TeamB": "Kamilius a Kukisman Incorporated",
-    "ScoreA": 0,
-    "ScoreB": 1,
-    "LatestGameTime": "2026-12-02 18:56:00"
-  },
-  {
-    "OverviewPage": "Streamers Clash/Season 5",
     "TeamA": "Dvorsnův institut kritiky",
     "TeamB": "Karzzyho Opičí Imaginárium",
     "ScoreA": 1,
@@ -340,7 +356,7 @@
     "TeamA": "Los Chavalines",
     "TeamB": "Quesazos",
     "ScoreA": 1,
-    "ScoreB": 1,
+    "ScoreB": 0,
     "LatestGameTime": "2026-12-01 20:11:00"
   },
   {
@@ -350,37 +366,5 @@
     "ScoreA": 1,
     "ScoreB": 0,
     "LatestGameTime": "2026-12-01 20:07:00"
-  },
-  {
-    "OverviewPage": "Prime League 2nd Division/2027 Season/Fall Relegation",
-    "TeamA": "Locked In (Dutch Team)",
-    "TeamB": "Team 300",
-    "ScoreA": 1,
-    "ScoreB": 2,
-    "LatestGameTime": "2026-12-01 20:04:00"
-  },
-  {
-    "OverviewPage": "Streamers Clash/Season 5",
-    "TeamA": "Kamilius a Kukisman Incorporated",
-    "TeamB": "SGooByDooByDoo",
-    "ScoreA": 1,
-    "ScoreB": 0,
-    "LatestGameTime": "2026-12-01 19:21:00"
-  },
-  {
-    "OverviewPage": "Prime League 2nd Division/2027 Season/Fall Relegation",
-    "TeamA": "MT1 Esports",
-    "TeamB": "No Need Orga",
-    "ScoreA": 2,
-    "ScoreB": 0,
-    "LatestGameTime": "2026-12-01 19:04:00"
-  },
-  {
-    "OverviewPage": "ElmiilloR Invitational Cup 2026",
-    "TeamA": "El Reinado Del Terror",
-    "TeamB": "Sakura (Spanish Team)",
-    "ScoreA": 1,
-    "ScoreB": 0,
-    "LatestGameTime": "2026-12-01 18:14:00"
   }
 ]
