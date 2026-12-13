@@ -1,11 +1,35 @@
 [
   {
+    "OverviewPage": "ElmiilloR Invitational Cup 2026",
+    "TeamA": "Desqualificats",
+    "TeamB": "El Reinado Del Terror",
+    "ScoreA": 0,
+    "ScoreB": 3,
+    "LatestGameTime": "2026-12-12 23:06:00"
+  },
+  {
     "OverviewPage": "RIVALS LEAGUE/2026 Season/Season 2 Playoffs",
     "TeamA": "Tung Sahur Mid",
     "TeamB": "Turbo Gaming",
     "ScoreA": 3,
     "ScoreB": 2,
     "LatestGameTime": "2026-12-12 19:31:00"
+  },
+  {
+    "OverviewPage": "ElmiilloR Invitational Cup 2026",
+    "TeamA": "Pilates & Matcha",
+    "TeamB": "Quesazos",
+    "ScoreA": 0,
+    "ScoreB": 5,
+    "LatestGameTime": "2026-12-12 18:15:00"
+  },
+  {
+    "OverviewPage": "TESFED Türkiye Cup 2026",
+    "TeamA": "PCIFIC Esports",
+    "TeamB": "SU Esports",
+    "ScoreA": 1,
+    "ScoreB": 3,
+    "LatestGameTime": "2026-12-12 17:43:00"
   },
   {
     "OverviewPage": "Streamers Clash/Season 5",
@@ -27,7 +51,7 @@
     "OverviewPage": "ElmiilloR Invitational Cup 2026",
     "TeamA": "Desqualificats",
     "TeamB": "los xokeros",
-    "ScoreA": 2,
+    "ScoreA": 0,
     "ScoreB": 2,
     "LatestGameTime": "2026-12-11 23:33:00"
   },
@@ -118,14 +142,6 @@
     "ScoreA": 0,
     "ScoreB": 2,
     "LatestGameTime": "2026-12-09 16:25:00"
-  },
-  {
-    "OverviewPage": "ElmiilloR Invitational Cup 2026",
-    "TeamA": "Pilates & Matcha",
-    "TeamB": "Quesazos",
-    "ScoreA": 0,
-    "ScoreB": 2,
-    "LatestGameTime": "2026-12-09 16:08:00"
   },
   {
     "OverviewPage": "League of Legends Caster & Host Championship 2026",
@@ -254,45 +270,5 @@
     "ScoreA": 1,
     "ScoreB": 2,
     "LatestGameTime": "2026-12-07 10:41:00"
-  },
-  {
-    "OverviewPage": "Streamers Clash/Season 5",
-    "TeamA": "Dvorsnův institut kritiky",
-    "TeamB": "Kolofouovo Bezcitný Gorily",
-    "ScoreA": 2,
-    "ScoreB": 1,
-    "LatestGameTime": "2026-12-06 21:49:00"
-  },
-  {
-    "OverviewPage": "ElmiilloR Invitational Cup 2026",
-    "TeamA": "Pilates & Matcha",
-    "TeamB": "los xokeros",
-    "ScoreA": 1,
-    "ScoreB": 0,
-    "LatestGameTime": "2026-12-06 21:24:00"
-  },
-  {
-    "OverviewPage": "Streamers Clash/Season 5",
-    "TeamA": "Karzzyho Opičí Imaginárium",
-    "TeamB": "Tomomočky",
-    "ScoreA": 1,
-    "ScoreB": 1,
-    "LatestGameTime": "2026-12-06 19:32:00"
-  },
-  {
-    "OverviewPage": "Prime League 2nd Division/2027 Season/Fall Playoffs",
-    "TeamA": "DKB XPERION NXT",
-    "TeamB": "VfB eSports",
-    "ScoreA": 0,
-    "ScoreB": 1,
-    "LatestGameTime": "2026-12-06 18:32:00"
-  },
-  {
-    "OverviewPage": "ElmiilloR Invitational Cup 2026",
-    "TeamA": "El Reinado Del Terror",
-    "TeamB": "Quesazos",
-    "ScoreA": 0,
-    "ScoreB": 1,
-    "LatestGameTime": "2026-12-06 18:04:00"
   }
 ]
