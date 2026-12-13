@@ -1,5 +1,29 @@
 [
   {
+    "OverviewPage": "RIVALS LEAGUE/2026 Season/Season 2 Playoffs",
+    "TeamA": "Tung Sahur Mid",
+    "TeamB": "Turbo Gaming",
+    "ScoreA": 3,
+    "ScoreB": 2,
+    "LatestGameTime": "2026-12-12 19:31:00"
+  },
+  {
+    "OverviewPage": "Streamers Clash/Season 5",
+    "TeamA": "Lynx Dark Tulenyx",
+    "TeamB": "Natyly Masové Kuličky",
+    "ScoreA": 5,
+    "ScoreB": 2,
+    "LatestGameTime": "2026-12-12 17:32:00"
+  },
+  {
+    "OverviewPage": "Streamers Clash/Season 5",
+    "TeamA": "Freezovi OneBlaďáci",
+    "TeamB": "Kamilius a Kukisman Incorporated",
+    "ScoreA": 2,
+    "ScoreB": 2,
+    "LatestGameTime": "2026-12-12 12:34:00"
+  },
+  {
     "OverviewPage": "ElmiilloR Invitational Cup 2026",
     "TeamA": "Desqualificats",
     "TeamB": "los xokeros",
@@ -152,14 +176,6 @@
     "LatestGameTime": "2026-12-08 20:01:00"
   },
   {
-    "OverviewPage": "Streamers Clash/Season 5",
-    "TeamA": "Freezovi OneBlaďáci",
-    "TeamB": "Kamilius a Kukisman Incorporated",
-    "ScoreA": 0,
-    "ScoreB": 2,
-    "LatestGameTime": "2026-12-08 18:24:00"
-  },
-  {
     "OverviewPage": "League of Legends Caster & Host Championship 2026",
     "TeamA": "PIG (LCC Team)",
     "TeamB": "WE Gold",
@@ -206,14 +222,6 @@
     "ScoreA": 1,
     "ScoreB": 1,
     "LatestGameTime": "2026-12-07 20:11:00"
-  },
-  {
-    "OverviewPage": "Streamers Clash/Season 5",
-    "TeamA": "Lynx Dark Tulenyx",
-    "TeamB": "Natyly Masové Kuličky",
-    "ScoreA": 2,
-    "ScoreB": 1,
-    "LatestGameTime": "2026-12-07 18:17:00"
   },
   {
     "OverviewPage": "ElmiilloR Invitational Cup 2026",
@@ -268,15 +276,15 @@
     "TeamA": "Karzzyho Opičí Imaginárium",
     "TeamB": "Tomomočky",
     "ScoreA": 1,
-    "ScoreB": 2,
+    "ScoreB": 1,
     "LatestGameTime": "2026-12-06 19:32:00"
   },
   {
     "OverviewPage": "Prime League 2nd Division/2027 Season/Fall Playoffs",
     "TeamA": "DKB XPERION NXT",
     "TeamB": "VfB eSports",
-    "ScoreA": 1,
-    "ScoreB": 3,
+    "ScoreA": 0,
+    "ScoreB": 1,
     "LatestGameTime": "2026-12-06 18:32:00"
   },
   {
@@ -284,23 +292,7 @@
     "TeamA": "El Reinado Del Terror",
     "TeamB": "Quesazos",
     "ScoreA": 0,
-    "ScoreB": 2,
+    "ScoreB": 1,
     "LatestGameTime": "2026-12-06 18:04:00"
-  },
-  {
-    "OverviewPage": "Nova Series/2026 Season/Playoffs",
-    "TeamA": "SK Gaming Avarosa",
-    "TeamB": "Vitality Rising Bees",
-    "ScoreA": 0,
-    "ScoreB": 3,
-    "LatestGameTime": "2026-12-06 17:55:00"
-  },
-  {
-    "OverviewPage": "Streamers Clash/Season 5",
-    "TeamA": "Freezovi OneBlaďáci",
-    "TeamB": "Natyly Masové Kuličky",
-    "ScoreA": 1,
-    "ScoreB": 2,
-    "LatestGameTime": "2026-12-06 16:52:00"
   }
 ]
