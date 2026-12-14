@@ -1,5 +1,21 @@
 [
   {
+    "OverviewPage": "Prime League 2nd Division/2027 Season/Fall Playoffs",
+    "TeamA": "The Bandits Prime",
+    "TeamB": "VfB eSports",
+    "ScoreA": 3,
+    "ScoreB": 2,
+    "LatestGameTime": "2026-12-13 20:13:00"
+  },
+  {
+    "OverviewPage": "RIVALS LEAGUE/2026 Season/Season 2 Playoffs",
+    "TeamA": "B2U",
+    "TeamB": "Tung Sahur Mid",
+    "ScoreA": 3,
+    "ScoreB": 1,
+    "LatestGameTime": "2026-12-13 18:32:00"
+  },
+  {
     "OverviewPage": "ElmiilloR Invitational Cup 2026",
     "TeamA": "Desqualificats",
     "TeamB": "El Reinado Del Terror",
@@ -35,7 +51,7 @@
     "OverviewPage": "Streamers Clash/Season 5",
     "TeamA": "Lynx Dark Tulenyx",
     "TeamB": "Natyly Masové Kuličky",
-    "ScoreA": 5,
+    "ScoreA": 4,
     "ScoreB": 2,
     "LatestGameTime": "2026-12-12 17:32:00"
   },
@@ -244,31 +260,7 @@
     "TeamA": "Coi",
     "TeamB": "Pilates & Matcha",
     "ScoreA": 1,
-    "ScoreB": 1,
+    "ScoreB": 0,
     "LatestGameTime": "2026-12-07 18:12:00"
-  },
-  {
-    "OverviewPage": "ElmiilloR Invitational Cup 2026",
-    "TeamA": "El Reinado Del Terror",
-    "TeamB": "Pilates & Matcha",
-    "ScoreA": 0,
-    "ScoreB": 2,
-    "LatestGameTime": "2026-12-07 16:12:00"
-  },
-  {
-    "OverviewPage": "League of Legends Caster & Host Championship 2026",
-    "TeamA": "Gaozi Black Sword",
-    "TeamB": "WR Boys",
-    "ScoreA": 1,
-    "ScoreB": 1,
-    "LatestGameTime": "2026-12-07 12:49:00"
-  },
-  {
-    "OverviewPage": "League of Legends Caster & Host Championship 2026",
-    "TeamA": "OIG (LCC Team)",
-    "TeamB": "PIG (LCC Team)",
-    "ScoreA": 1,
-    "ScoreB": 2,
-    "LatestGameTime": "2026-12-07 10:41:00"
   }
 ]
