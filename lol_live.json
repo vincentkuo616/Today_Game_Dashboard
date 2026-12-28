@@ -1,17 +1,25 @@
 [
   {
+    "OverviewPage": "RTV/2027 Season/Spring Season",
+    "TeamA": "Never Give Up (Vietnamese Team)",
+    "TeamB": "ZEN Esports (Vietnamese Team)",
+    "ScoreA": 4,
+    "ScoreB": 4,
+    "LatestGameTime": "2026-12-27 12:14:00"
+  },
+  {
     "OverviewPage": "ElmiilloR Invitational Cup 2026",
     "TeamA": "Sakura (Spanish Team)",
     "TeamB": "los xokeros",
     "ScoreA": 1,
-    "ScoreB": 6,
+    "ScoreB": 5,
     "LatestGameTime": "2026-12-19 16:59:00"
   },
   {
     "OverviewPage": "League of Legends Caster & Host Championship 2026",
     "TeamA": "Gaozi Black Sword",
     "TeamB": "PIG (LCC Team)",
-    "ScoreA": 5,
+    "ScoreA": 4,
     "ScoreB": 1,
     "LatestGameTime": "2026-12-19 09:52:00"
   },
@@ -44,7 +52,7 @@
     "TeamA": "OIG (LCC Team)",
     "TeamB": "WE Gold",
     "ScoreA": 1,
-    "ScoreB": 5,
+    "ScoreB": 3,
     "LatestGameTime": "2026-12-14 10:57:00"
   },
   {
@@ -214,29 +222,5 @@
     "ScoreA": 0,
     "ScoreB": 2,
     "LatestGameTime": "2026-12-09 16:25:00"
-  },
-  {
-    "OverviewPage": "ElmiilloR Invitational Cup 2026",
-    "TeamA": "Desqualificats",
-    "TeamB": "Los Chavalines",
-    "ScoreA": 2,
-    "ScoreB": 0,
-    "LatestGameTime": "2026-12-08 23:27:00"
-  },
-  {
-    "OverviewPage": "Prime League 2nd Division/2027 Season/Fall Playoffs",
-    "TeamA": "Babos Gaming",
-    "TeamB": "The Bandits Prime",
-    "ScoreA": 0,
-    "ScoreB": 1,
-    "LatestGameTime": "2026-12-08 20:40:00"
-  },
-  {
-    "OverviewPage": "Streamers Clash/Season 5",
-    "TeamA": "Kamilius a Kukisman Incorporated",
-    "TeamB": "Natyly Masové Kuličky",
-    "ScoreA": 0,
-    "ScoreB": 1,
-    "LatestGameTime": "2026-12-08 20:17:00"
   }
 ]
